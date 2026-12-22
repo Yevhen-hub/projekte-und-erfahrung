@@ -102,7 +102,7 @@ besiegen kann.
 ### Was ich dabei gelernt habe
 
 - Klassen und Vererbung (`GameSprite` als Basisklasse für `Player`,
-  `Enemy`, `Sword` und `Boss`)
+  `Cyborg`, `Sword` und `Boss`)
 - Eine Spielschleife mit Pygame (Eingabe, Bewegung, Kollisionen)
 
 ### Starten
